@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="icon" href="favicon.ico.jpg">
+    <style>
+    /* General Styling */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        scroll-behavior: smooth;
+        background-color: #fcfcfc;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        cursor: pointer;
+    }
+
+    /* Header */
+    header {
+        background-color: #1e1e2f;
+        color: whitesmoke;
+        text-align: center;
+        padding: 3rem 1rem;
+        border-bottom: gold solid;
+    }
+
+    header img {
+        height: 250px;
+        width: 250px;
+        border: gold solid;
+        border-radius: 35px 45px;
+    }
+
+    header img:hover{
+    animation: spin 6s linear infinite;
+    }
+
+    @keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+    }
+    header h1 {
+        margin: 0.5rem 0;
+        font-size: 2.5rem;
+    }
+
+    header p {
+        margin: 0.2rem 0 1rem 0;
+        font-size: 1.2rem;
+    }
+
+    header nav a {
+        color: whitesmoke   ;
+        margin: 0 1rem;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+    header nav a:hover {
+        color: gold;
+    }
+
+    /* Sections */
+    section {
+        padding: 4rem 1rem;      
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    section img {
+        height: 250px;
+        width: 400px;
+        border: gold solid;
+    }
+
+    section img:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 2rem;
+        position: relative;
+    }
+
+    section h2::after {
+        content: '';
+        display: block;
+        width: 60px;
+        height: 3px;
+        background: #1e1e2f;
+        margin: 10px auto 0 auto;
+        border-radius: 2px;
+    }
+
+    /* Skills */
+    ul {
+        list-style-type: none;
+        padding: 0;
+        text-align: center;
+        color: rgb(2, 2, 2);
+        background-color: #1e1e2f;
+        border: grey solid;
+        border-radius: 25px 40px;
+    }
+
+    ul li {
+        display: inline-block;
+        margin: 0.5rem 1rem;
+        padding: 10px;
+        background-color: whitesmoke;
+        border-radius: 5px;
+        font-weight: bold;
+        border: gold solid;
+    }
+
+    ul li:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Projects */
+    .project {
+        background-color:#1e1e2f;
+        border: grey solid;
+        color: whitesmoke;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border-radius: 25px 45px;
+    }
+
+    .project:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 2rem 1rem;
+        background-color: #1e1e2f;
+        color: #fff;
+        border-top: gold solid;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 2rem;
+        }
+        header p {
+            font-size: 1rem;
+        }
+        ul li {
+            display: block;
+            margin: 0.5rem auto;
+        }
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Pictures/formalatt.jpg" >
+        <h1>Hi, I'm Densio</h1>
+        <p>Dennis Jr. B. Gamboa</p>
+        <p>Information Technology</p>
+        <h3>Freelancer | Designer | Web Developer | Technical Assistant </h3>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Certificates</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p><b>I am a passionate Freelancer , Technical assistant , Designer and Front-end Web Developer. I enjoy combining creativity with technology to deliver solutions that are both visually appealing and highly functional. As a freelancer, I thrive on collaborating with clients to bring their ideas to life, and as a technical assistant, I ensure smooth operations through problem-solving and efficient support.</b></p>
+    </section>
+    
+    <section id="about">
+        <ul>
+            <li><img src="Pictures/Freelancer.jpg"></li>
+            <li><img src="Pictures/Frontend.jpg"></li>
+            <li><img src="Pictures/Designer.jpg"></li>
+            <li><img src="Pictures/Technical.jpg"></li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Web Development</li>
+            <li>Presentation Designing</li>
+            <li>Computer Literate</li>
+            <li>Data and Time Management</li>
+            <li>Troubleshooting</li>
+        </ul>
+    </section>
+
+
+
+    <section id="projects">
+        <h2>Certificates</h2>
+        <div class="project">
+            <img src="Pictures/ed8d234a-faeb-4b55-9dbc-b86edffaf965.png">
+            <h3>Web Development</h3>
+            <p>A personal portfolio website built with HTML, CSS, and JS.</p>
+        </div>
+        <div class="project">
+            <img src="Pictures/2817da30-21fc-498a-94c7-9a52bf9164ff.png">
+            <h3>Programming</h3>
+            <p>Introduction to C++/</p>
+        </div>
+        <div class="project">
+            <img src="Pictures/TESDA.jfif">
+            <h3>Digital Marketing</h3>
+            <p>Introduction to Digital Marketing/</p>
+        </div>
+    </section>
+
+     <section id="contacts">
+        <h2>Contacts</h2>
+        <ul>
+            <li>Gmail: adi.densio @gmail.com</li>
+            <li>No.: 09953786217</li>
+            <li>LinkedIn: www.linkedin.com/in/densio</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; Densio | Thanks For Viewing</p>
+    </footer>
+</body>
+</html>
